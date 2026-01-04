@@ -1,0 +1,4 @@
+{
+  "*.{ts,js,json,md,css,html,yml,yaml}": "prettier --write",
+  "schema.prisma": "pnpm exec prisma format"
+}
